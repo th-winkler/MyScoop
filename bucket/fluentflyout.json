@@ -1,10 +1,10 @@
 {
-  "version": "2.18.1",
+  "version": "2.18.2",
   "description": "FluentFlyout is an open-source Windows flyout replacement featuring media controls, volume controls, taskbar widgets, and Fluent 2 styling.",
   "homepage": "https://fluentflyout.com/",
   "license": "GPL-3.0-only",
-  "url": "https://files.fluentflyout.com/FluentFlyout_2.18.1_x64_Installer.zip",
-  "hash": "c09d02b2b621d6d117dec6f7f6ceb891a4fc9f9d5a8b3a112528ca20a49d5c13",
+  "url": "https://files.fluentflyout.com/FluentFlyout_2.18.2_x64_Installer.zip",
+  "hash": "4a924484fe4658eac2960da58faa350cef3d8d794311d26f16ec5c5e3b1582bf",
   "installer": {
     "script": [
       "$systemFiles = Join-Path $dir 'SystemFiles'",
@@ -33,7 +33,7 @@
     ]
   },
   "notes": [
-    "Official release notes: https://github.com/unchihugo/FluentFlyout/releases/tag/v2.18.1",
+    "Official release notes: https://github.com/unchihugo/FluentFlyout/releases/tag/v2.18.2",
     "Installs the developer-provided MSIX bundle, not a portable executable; Windows manages the installed app and its settings.",
     "Initial setup or signing-certificate changes may require interactive administrator consent. Review the certificate carefully: trusting a self-signed root gives it broad trust.",
     "Close FluentFlyout before updates if Windows reports the app is in use. Do not let the Microsoft Store replace this edition.",
